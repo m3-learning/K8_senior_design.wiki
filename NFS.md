@@ -139,6 +139,7 @@ kubectl apply -f test-deployment.yaml.
 If you encounter any issues during the setup process, here are a few common problems and their solutions:
 
 Issue: NFS server not starting. Solution: Check the NFS server status using systemctl status nfs-kernel-server. If it’s not active, try restarting it with sudo systemctl restart nfs-kernel-server.
+
 Issue: Permission denied when trying to access the NFS share from a client node. Solution: Make sure the shared directory’s permissions are correctly set on the NFS server. The directory should be owned by nobody:nogroup and have the permissions 2770
 
 Important: Remember to replace `MASTER_NODE_IP` and `WORKER_NODE_IP` with the actual IP addresses when you're implementing these steps. 
